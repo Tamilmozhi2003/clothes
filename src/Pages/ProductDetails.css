@@ -1,0 +1,148 @@
+.product-details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (min-width: 900px) {
+  .product-details-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.product-gallery {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gallery-img {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background-color: var(--secondary-color);
+}
+
+.product-info-panel {
+  flex: 1;
+  position: sticky;
+  top: 100px; /* To prevent overlapping with navbar */
+  padding: 20px 0;
+}
+
+.pd-title {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.pd-price {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 24px;
+}
+
+.pd-description {
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 32px;
+  font-size: 15px;
+}
+
+.pd-sizes h4, .pd-quantity h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.size-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.size-btn {
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--border-color);
+  background: rgb(251, 250, 250);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.size-btn:hover {
+  border-color: var(--primary-color);
+}
+
+.size-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  width: fit-content;
+  border-radius: var(--radius-rounded);
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.quantity-selector button {
+  background: none;
+  border: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--text-color);
+  transition: background 0.2s;
+}
+
+.quantity-selector button:hover {
+  background-color: var(--secondary-color);
+}
+
+.quantity-selector span {
+  width: 40px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.pd-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+}
+
+.add-to-wishlist-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+}
+
+.add-to-wishlist-btn.active {
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.add-to-wishlist-btn.active:hover {
+  background-color: #e3c1c1;
+}
